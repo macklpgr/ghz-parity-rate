@@ -1,0 +1,16 @@
+Lean 4.33.1, Mathlib v4.33.1, 28 December 2026
+lake build: completed successfully (2026 jobs)
+leanchecker on the 16 modules Parity.*: exit 0
+
+'GHZ.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.entropy_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.exact_information' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.section_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.game_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.Five.all_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.Five.step_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.Five.exact_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.Table.cyclic_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GHZ.Table.integers' depends on axioms: [propext, Classical.choice, Quot.sound]

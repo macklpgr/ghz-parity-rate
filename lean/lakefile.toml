@@ -1,0 +1,15 @@
+name = "ghz-parity-rate"
+version = "1.0.0"
+defaultTargets = ["Parity", "Audit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Parity"
+globs = ["Parity.+"]
+
+[[lean_lib]]
+name = "Audit"
