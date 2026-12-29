@@ -1,5 +1,7 @@
 # The GHZ repetition rate and Shin's sum–difference conjecture
 
+[Hexagon 2612.10449](https://hexagonmath.org/2612.10449) · [interactive page](https://onlytheorems.com/paper/ghz-parity-rate)
+
 **Equivalent forms of two open problems.** Both problems stay open. The paper restates them and proves some cases of the new statements.
 
 **Problem 1.** Three players receive bits x, y, z with x + y + z even and answer with one bit each. They win if the sum of the answers has the parity of x ∨ y ∨ z. This is the GHZ game. Played n times in parallel, it can be won with probability about ρⁿ by classical players. Chandler and Zong proved ρ ≥ √3/2. Is that the exact rate?
